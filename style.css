@@ -1,0 +1,14 @@
+:root{
+    --primary: #5E3BEE;
+
+}
+.color{
+    color: var(--primary);
+}
+.click{
+    color: white;
+    background-color: var(--primary);
+}
+.card-img-top{
+    width: 50px;
+}
